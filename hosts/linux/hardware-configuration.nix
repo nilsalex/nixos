@@ -67,4 +67,6 @@
   };
 
   services.throttled.enable = true;
+
+  services.netbird.enable = true;
 }
