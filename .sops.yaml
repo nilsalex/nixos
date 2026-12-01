@@ -1,5 +1,5 @@
 keys:
-  - &linux age1g8fqjyvf9vphltqaw0tartmchl04maevq67fqlrtqly0xltq8sysjuqyqw
+  - &linux age10n3px8p7a2ukavjs89w4pv6nhg6w6aq479p9w98m4l0n3pk6r4gq4mtmra
   - &alexntng age1g8fqjyvf9vphltqaw0tartmchl04maevq67fqlrtqly0xltq8sysjuqyqw
 creation_rules:
   - path_regex: secrets/.*\.(yaml|json|env|ini)$
